@@ -1,0 +1,41 @@
+.daniel{
+  h1{
+color: #A61E4D;
+  }  
+
+h2{
+    background-color: #A61E4D;
+    color: white;
+    width: 1000px;
+}
+
+}
+
+
+.destaque{
+  background-color: #FDE5EA;
+}
+
+.fundo{
+  background-color: #FFF8F6;
+}
+
+.coluna{
+  background-color: white;
+  border: 2px solid  #F6CDD2;
+  text-align: center;
+    
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+}
+
+.botao{
+  background-color: #F27C8D;
+  color: white;
+}
+
+.rosa{
+  color: #A61E4D;
+}
+

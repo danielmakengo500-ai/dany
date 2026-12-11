@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>casa de bolo</title>
+    <link rel="stylesheet" href="style.css">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="fundo">
+    
+
+    <div class="container-fluid daniel">
+
+
+<center>
+    <img src="logo.png" width="200">
+    <h1>Casa de Bolos</h1>
+    <h2>Os melhores bolos para o seu café da tarde. Feitos com carinho</h2>
+</center>
+
+
+    </div>
+
+<br>
+<br>
+
+<hr>
+
+
+
+
+<div class="container destaque">
+
+<div class="row align-items-center">
+
+    <div class="col">
+        <img src="historia.png" width="90%"height="auto">
+    </div>
+
+<div class="col">
+    <h1 class="rosa">Nossa história</h1>
+    <p>Tudo começou com um sonho e uma paixão: transformar momentos simples em lembranças deliciosas. A Casa de Bolos nasceu do carinho pela confeitaria e do desejo de levar sabor, alegria e afeto para cada cliente. Cada bolo é preparado com dedicação, ingredientes selecionados e aquele toque especial que faz toda a diferença.
+Mais do que vender bolos, queremos fazer parte dos seus momentos especiais!</p>
+</div>
+
+
+</div>
+</div>
+
+<hr>
+
+
+<div class="container">
+    <div class="row gap-2">
+        <div class="col coluna">
+            <img src="chocolate.png"width="90%"height="auto">
+            <h3>Bolo de chocolate</h3>
+            <p>Massa fofinha com cobertura de chocolate</p>
+            <button class="botao" onclick="pedirBolo('Chocolate')">Eu quero!</button>
+        </div>
+          <div class="col coluna">
+            <img src="cenoura.png"width="90%"height="auto">
+            <h3>Bolo de cenoura</h3>
+            <p>Tradicional bolo de cenoura com cobertura</p>
+             <button class="botao" onclick="pedirBolo('Cenoura')">Eu quero!</button>
+          </div>
+            <div class="col coluna">
+                <img src="morango.png"width="90%"height="auto">
+                <h3>Bolo de morango</h3>
+                <p>Recheado com creme e pedaços de morango</p>
+                 <button class="botao" onclick="pedirBolo('Morango')">Eu quero!</button>
+            </div>
+    </div>
+</div>
+
+<br>
+<hr>
+
+
+<div class="container destaque">
+
+  <center><h2 class="rosa">Destaques da casa</h2></center>  
+<br>
+<div class="row align-items-center">
+
+
+<div class="col folha">
+ <img src="pistache.png"width="600" height="500">
+            <h3 class="rosa">Bolo de Pistache </h3>
+            <p>Massa leve com recheio cremoso de pistache, finalizado com pedaços de pistache para uma experiência irresistível</p>
+             <button class="botao" onclick="pedirBolo('Pistache')">Eu quero!</button></center>
+             
+</div>
+
+
+<div class="col folha">
+    <center>
+     <img src="brigadeiro.png"width="600" height="500">
+            <h3 class="rosa"> brigadeiro branco</h3>
+            <p>Uma deliciosa combinação de massa de chocolate com recheio cremoso de brigadeiro branco, perfeita para quem ama sabores especiais.</p>
+             <button class="botao" onclick="pedirBolo('Brigadeiro')">Eu quero!</button></center>
+             
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+<div class="container">
+    <div class="row">
+        <div class="col coluna">
+            <img src="prestigio.png"width="90%"height="auto">
+            <h3>Bolo Prestígio </h3>
+            <p>Chocolate com recheio de coco</p>
+             <button class="botao" onclick="pedirBolo('Prestígio')">Eu quero!</button>
+        </div>
+          <div class="col coluna">
+            <img src="limao.png"width="90%"height="auto">
+            <h3>Bolo de limão</h3>
+            <p>Massa leve com cobertura de limão</p> 
+            <button class="botao" onclick="pedirBolo('limão')">Eu quero!</button>
+          </div>
+            <div class="col coluna">
+                <img src="red.png"width="90%"height="auto">
+                <h3>Red Velvet</h3>
+                <p>Massa vermelha com creme especial</p>
+                 <button class="botao" onclick="pedirBolo('Red Velvet')">Eu quero!</button>
+            </div>
+    </div>
+</div>
+
+<br>
+<hr>
+
+
+<DIV class="container-fluid">
+   <h1 class="rosa"><center>Escolha seus favorito e viva momentos doces!</center></h1> 
+
+</DIV>
+
+
+<script>
+    function pedirBolo(sabor){
+        let nome = prompt("Digite seu nome");
+        let qtd = prompt("Quantas fatias deseja?");
+
+        alert( "Olá, " + nome +"!\n confira o seu pedido abiaxo: \n sabor de bolo: " + sabor + "\n quantidades de fatias: " + qtd + "\n o pedido será enviado em breve");
+
+    }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
